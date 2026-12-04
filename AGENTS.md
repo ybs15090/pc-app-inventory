@@ -29,6 +29,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 - `.media/svg/` — 软件图标（SVG 格式），用于 `README.md` 等页面
 - `.media/png/` — 截图和演示图片
 - `.media/jpg/`、`.media/ico/` — 已有 JPG 与 ICO 资源
+- `.media/webp/` — WebP 格式图标（如 NFC Tools、NFC Tasks、Tailscale）
 - `.media/svg_black/` — VS Code 专用图标（深色主题适配）
 
 引用图片时使用相对路径，如 `../../../.media/svg/example.svg`（从目标 .md 文件的相对层级计算）。

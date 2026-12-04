@@ -35,7 +35,7 @@ Tools and apps for the iOS / iPadOS system.
 | Linux | 14 | 8 | **22** |
 | MacOS | 0 | 0 | **0** |
 | General | 12 | 27 | **39** |
-| Android | 0 | 9 | **9** |
+| Android | 0 | 11 | **11** |
 | iOS | 0 | 0 | **0** |
 <!-- software-stats:end -->
 
