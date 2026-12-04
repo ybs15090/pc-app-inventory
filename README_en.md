@@ -12,6 +12,10 @@ A section for essential Windows applications and productivity tools.
 
 Currently focused on Ubuntu-related software and useful Linux utilities.
 
+## [MacOS](MacOS/README.md)
+
+Software and tools for the macOS system.
+
 ## [General](General/README.md)
 
 General software and settings that work across platforms.

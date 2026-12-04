@@ -12,6 +12,10 @@
 
 目前主要是 Ubuntu 相关的软件和实用 Linux 工具。
 
+## [MacOS](MacOS/README.md)
+
+适用于 macOS 的软件与工具。
+
 ## [General](General/README.md)
 
 跨平台通用软件与配置。
