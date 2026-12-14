@@ -39,7 +39,7 @@ iOS / iPadOS 系统的工具与应用。
 | Linux | 14 | 8 | **22** |
 | MacOS | 0 | 0 | **0** |
 | General | 12 | 27 | **39** |
-| Android | 0 | 11 | **11** |
+| Android | 0 | 12 | **12** |
 | iOS | 0 | 0 | **0** |
 <!-- software-stats:end -->
 
